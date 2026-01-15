@@ -133,7 +133,7 @@
       "projects": [
         {
           "name": "Taisia S.",
-          "path": "./2025/Taisia7/",
+          "path": "./2025/taisia",
           "description": "Tabular advent calendar"
         },
         {
@@ -239,6 +239,11 @@
         {
           "name": "Rostislav",
           "path": "./2025/rostik/",
+          "description": "Advent calendar"
+        },
+         {
+          "name": "Ivan",
+          "path": "./2025/ivan/",
           "description": "Advent calendar"
         }
       ]
