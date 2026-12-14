@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Christmas Gift</title>
+<style>
+body{text-align:center;background:#fee9ed;
+font-family:Arial;padding-top:80px}
+#gift{font-size:120px;cursor:pointer}
+h1{color:#bd1745}
+</style>
+</head>
+<body>
+<h1>Your Christmas Present!</h1>
+<div id="gift" onclick="openGift()">🎁</div>
+<h2 id="message">Click the gift!</h2>
+<script>
+function openGift(){
+document.getElementById("gift").innerHTML="🎉";
+document.getElementById("message").innerHTML=
+"Surprise! You are amazing! ❤️ Merry Christmas!";
+}
+</script>
+</body>
+</html>

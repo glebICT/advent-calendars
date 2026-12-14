@@ -1,0 +1,20 @@
+td{
+    width: 64px;
+   height: 64px;
+background-color: red;
+text-align: center;
+border-radius: 10px;
+a{
+    color: rgb(255, 255, 255);
+}
+body {
+    background-image: url("https://sloanes.co.th/wp-content/uploads/2026/07/800px-Christmas_Tree_56651310-1920x1080-c-center.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+}

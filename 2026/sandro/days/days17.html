@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Christmas Candy Shop</title>
+<style>
+body{background:#ffe9ed;text-align:center;
+font-family:Arial;color:#a20e36}
+.item{background:white;padding:20px;
+margin:12px;border-radius:15px}
+button{background:#b71936;color:white;
+border:0;padding:10px;border-radius:10px}
+</style>
+</head>
+<body>
+<h1>🍭 Christmas Candy Shop</h1>
+<div class="item">🍬 Candy Cane - $2
+<button onclick="buy('Candy Cane')">Buy</button></div>
+<div class="item">🍪 Gingerbread - $3
+<button onclick="buy('Gingerbread')">Buy</button></div>
+<div class="item">🍫 Chocolate - $4
+<button onclick="buy('Chocolate')">Buy</button></div>
+<p id="result">Your basket is empty!</p>
+<script>
+function buy(item){
+document.getElementById("result").innerHTML=
+item+" added to your basket! 🎁";
+}
+</script>
+</body>
+</html>

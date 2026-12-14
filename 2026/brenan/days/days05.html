@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Day 5 - Dad Joke</title>
+
+<style>
+body {
+    background-color: #145c38;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+.joke {
+    background: #fff8e7;
+    color: darkgreen;
+    padding: 35px;
+    margin: 100px auto;
+    width: 300px;
+    border-radius: 20px;
+}
+
+button {
+    background: #d52d3d;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎄 DAY 5 🎅</h1>
+<h3>Dad Joke of the Day</h3>
+
+<div class="joke">
+    <h2>😂 Today's Joke</h2>
+
+    <p>Why did Santa go to music school?</p>
+
+    <button onclick="reveal()">REVEAL ANSWER</button>
+
+    <h3 id="answer"></h3>
+</div>
+
+<audio id="laugh" src="mr_krabs_laughing.mp3"></audio>
+
+<script>
+function reveal() {
+    document.getElementById("answer").innerHTML =
+    "Because he wanted to improve his wrapping skills! 🎁";
+
+    let laugh = document.getElementById("laugh");
+    laugh.currentTime = 0;
+    laugh.play();
+}
+</script>
+
+<p>Come back tomorrow for Day 6! ⭐</p>
+
+</body>
+</html>

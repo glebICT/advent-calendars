@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Gingerbread Christmas House</title>
+<style>
+body {
+  background: linear-gradient(#b9eaff,#fff4df);
+  text-align: center;
+  font-family: Arial;
+  color: #793d25;
+  padding: 20px;
+}
+h1 {color:#b32636;}
+.house {
+  font-size: 110px;
+  margin: 30px;
+  background: #fff0d0;
+  padding: 25px;
+  border-radius: 25px;
+}
+button {
+  background: #b32636;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  margin: 6px;
+  border-radius: 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+#message {
+  font-size: 20px;
+  color: #26734d;
+}
+</style>
+</head>
+<body>
+
+<h1>🏠 Gingerbread House Decorator</h1>
+<p>Make your own magical Christmas house!</p>
+
+<div class="house" id="house">🏠</div>
+
+<button onclick="decorate('🎄')">Add Tree</button>
+<button onclick="decorate('⭐')">Add Star</button>
+<button onclick="decorate('🎀')">Add Bow</button>
+<button onclick="decorate('❄️')">Add Snow</button>
+<button onclick="decorate('🍬')">Add Candy</button>
+
+<br><br>
+
+<button onclick="resetHouse()">Reset House</button>
+
+<p id="message">Start decorating! 🎁</p>
+
+<script>
+let decorations = [];
+
+function decorate(item) {
+  decorations.push(item);
+  document.getElementById("house").innerHTML =
+    "🏠<br>" + decorations.join(" ");
+  document.getElementById("message").innerHTML =
+    "Your Christmas house is getting prettier! ❤️";
+}
+
+function resetHouse() {
+  decorations = [];
+  document.getElementById("house").innerHTML = "🏠";
+  document.getElementById("message").innerHTML =
+    "Let's decorate again! 🎄";
+}
+</script>
+
+</body>
+</html>

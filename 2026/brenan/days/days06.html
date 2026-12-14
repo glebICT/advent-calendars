@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Day 6 - Reaction Game</title>
+
+<style>
+body {
+    background: #145c38;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+.game {
+    background: white;
+    color: darkgreen;
+    padding: 30px;
+    margin: 80px auto;
+    width: 300px;
+    border-radius: 20px;
+}
+
+button {
+    background: #d52d3d;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#tree {
+    font-size: 65px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎄 DAY 6 🎮</h1>
+<h3>Christmas Reaction Game!</h3>
+
+<div class="game">
+    <h2>Click the Tree!</h2>
+    <p>You have 10 seconds. How many clicks can you get?</p>
+
+    <div id="tree" onclick="clickTree()">🎄</div>
+
+    <h3>Score: <span id="score">0</span></h3>
+    <h3>Time: <span id="time">10</span></h3>
+
+    <button onclick="startGame()">START GAME</button>
+
+    <h3 id="result"></h3>
+</div>
+
+<script>
+let score = 0;
+let time = 10;
+let timer;
+let playing = false;
+
+function startGame() {
+    clearInterval(timer);
+
+    score = 0;
+    time = 10;
+    playing = true;
+
+    document.getElementById("score").innerHTML = score;
+    document.getElementById("time").innerHTML = time;
+    document.getElementById("result").innerHTML = "GO! 🎅";
+
+    timer = setInterval(function() {
+        time--;
+        document.getElementById("time").innerHTML = time;
+
+        if (time === 0) {
+            clearInterval(timer);
+            playing = false;
+            document.getElementById("result").innerHTML =
+            "🎉 GAME OVER! Your score: " + score;
+        }
+    }, 1000);
+}
+
+function clickTree() {
+    if (playing) {
+        score++;
+        document.getElementById("score").innerHTML = score;
+    }
+}
+</script>
+
+</body>
+</html>

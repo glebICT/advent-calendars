@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Day 9 - Christmas Memories</title>
+
+<style>
+body {
+    background: #263d30;
+    color: #fff0d5;
+    text-align: center;
+    font-family: Georgia;
+}
+
+.album {
+    background: #f5e6c9;
+    color: #693c2c;
+    width: 300px;
+    margin: 70px auto;
+    padding: 30px;
+    border-radius: 10px;
+    border: 5px solid #a77b4b;
+}
+
+.photo {
+    background: #d9c4a0;
+    padding: 25px;
+    font-size: 90px;
+    border: 5px solid white;
+}
+
+button {
+    background: #963e32;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#memory {
+    font-size: 17px;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎞️ DAY 9 🎄</h1>
+<h3>A Trip Back in Time...</h3>
+
+<div class="album">
+
+    <h2>Christmas Memories</h2>
+
+    <div class="photo">🎄</div>
+
+    <p>December 25th, 2005</p>
+
+    <button onclick="openMemory()">
+    OPEN A MEMORY ✨
+    </button>
+
+    <p id="memory"></p>
+
+</div>
+
+<h3>
+"One day, these will be the good old days."
+</h3>
+
+<p>❤️ Make every Christmas count.</p>
+
+<script>
+let memories = [
+    "Remember when Christmas felt like magic? ❤️",
+    "The excitement of waking up to presents! 🎁",
+    "Christmas movies, blankets and hot chocolate. ☕",
+    "When decorating the tree was the best day ever! 🎄",
+    "Some memories never get old. ✨"
+];
+
+function openMemory() {
+    let random = Math.floor(Math.random() * memories.length);
+
+    document.getElementById("memory").innerHTML =
+    memories[random];
+}
+</script>
+
+</body>
+</html>
