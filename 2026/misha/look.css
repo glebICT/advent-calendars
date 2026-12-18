@@ -1,0 +1,63 @@
+body {
+    background: #f5f5f5;
+
+    .door-container {
+        width: fit-content;
+        position: relative;
+        perspective: 600px;
+        margin: 50px;
+
+        display: grid;
+        grid-template-columns: repeat(4, 150px);
+        grid-template-rows: repeat(6, 150px);
+        gap: 15px;
+
+        .door {
+            width: 150px;
+            height: 150px;
+            background: green;
+
+            position: relative;
+            z-index: 2;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 35px;
+            color: white;
+
+            transform-origin: left center;
+            transition: transform 0.8s ease;
+            cursor: pointer;
+        }
+
+        .hidden-content {
+            display: none;
+        }
+    }
+}
+
+.door.open {
+    transform: rotateY(-110deg);
+}
+.day {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    transform-style: preserve-3d;
+}
+
+.present {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.day > .door {
+    position: absolute;
+    top: 0;
+    left: 0;
+}

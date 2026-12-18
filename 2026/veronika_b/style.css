@@ -1,0 +1,20 @@
+body{
+    background: green;
+    h1{
+        text-align: center;
+    }
+    table{
+        width: 400px;
+        margin: auto;
+        tr{
+            td{
+                background-color: crimson;
+                padding: 20px;
+                text-align: center;
+                a{
+                    font-size: 20px;
+                }
+            }
+        }
+    }
+}

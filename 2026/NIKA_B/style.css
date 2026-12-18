@@ -1,0 +1,12 @@
+body{
+    background: rgb(67, 179, 187);
+    table{
+        tr{
+            td{
+                a{
+                    font-size: 60px;
+                }
+            }
+        }
+    }
+}

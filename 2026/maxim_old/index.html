@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas Advent Calendar</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Arial,sans-serif;color:white;text-align:center;
+background:linear-gradient(rgba(3,15,35,.68),rgba(3,15,35,.82)),url("https://images.unsplash.com/photo-1482517967863-00e15c9b44be?w=1800") center/cover fixed}
+h1{padding:35px 12px 0;font-size:clamp(28px,5vw,44px);text-shadow:0 0 15px gold}
+.subtitle{font-size:18px;margin-bottom:25px}
+.calendar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;max-width:900px;margin:25px auto;padding:15px}
+.day{min-height:105px;border:2px solid gold;border-radius:15px;background:linear-gradient(145deg,#164b45,#092c37);color:white;font-size:30px;font-weight:bold;cursor:pointer;box-shadow:0 0 12px #ffd70055;transition:.25s}
+.day:hover{transform:scale(1.07) rotate(2deg);background:#a52335;box-shadow:0 0 25px gold}
+.day span{display:block;font-size:14px;margin-top:8px}
+.lights{display:flex;justify-content:center;gap:22px;padding:15px;flex-wrap:wrap}
+.bulb{width:16px;height:24px;border-radius:50%;animation:glow 1s infinite alternate}
+.bulb:nth-child(4n+1){background:red}.bulb:nth-child(4n+2){background:yellow}.bulb:nth-child(4n+3){background:lime}.bulb:nth-child(4n){background:#00cfff}
+@keyframes glow{to{box-shadow:0 0 20px white;filter:brightness(1.5)}}
+.star{position:fixed;top:-30px;color:gold;pointer-events:none;z-index:-1;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media(max-width:650px){.calendar{grid-template-columns:repeat(3,1fr);gap:9px;padding:10px}.day{min-height:85px}}
+</style>
+</head>
+<body>
+<div class="lights"><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div></div>
+<h1>🎄 Christmas Advent Calendar 🎄</h1>
+<p class="subtitle">Choose a day and open your Christmas surprise!</p>
+<div class="calendar">
+<a href="day1.html" style="text-decoration:none"><button class="day">1<span>🎁 Open</span></button></a>
+<a href="day2.html" style="text-decoration:none"><button class="day">2<span>🎁 Open</span></button></a>
+<a href="day3.html" style="text-decoration:none"><button class="day">3<span>🎁 Open</span></button></a>
+<a href="day4.html" style="text-decoration:none"><button class="day">4<span>🎁 Open</span></button></a>
+<a href="day5.html" style="text-decoration:none"><button class="day">5<span>🎁 Open</span></button></a>
+<a href="day6.html" style="text-decoration:none"><button class="day">6<span>🎁 Open</span></button></a>
+<a href="day7.html" style="text-decoration:none"><button class="day">7<span>🎁 Open</span></button></a>
+<a href="day8.html" style="text-decoration:none"><button class="day">8<span>🎁 Open</span></button></a>
+<a href="day9.html" style="text-decoration:none"><button class="day">9<span>🎁 Open</span></button></a>
+<a href="day10.html" style="text-decoration:none"><button class="day">10<span>🎁 Open</span></button></a>
+<a href="day11.html" style="text-decoration:none"><button class="day">11<span>🎁 Open</span></button></a>
+<a href="day12.html" style="text-decoration:none"><button class="day">12<span>🎁 Open</span></button></a>
+<a href="day13.html" style="text-decoration:none"><button class="day">13<span>🎁 Open</span></button></a>
+<a href="day14.html" style="text-decoration:none"><button class="day">14<span>🎁 Open</span></button></a>
+<a href="day15.html" style="text-decoration:none"><button class="day">15<span>🎁 Open</span></button></a>
+<a href="day16.html" style="text-decoration:none"><button class="day">16<span>🎁 Open</span></button></a>
+<a href="day17.html" style="text-decoration:none"><button class="day">17<span>🎁 Open</span></button></a>
+<a href="day18.html" style="text-decoration:none"><button class="day">18<span>🎁 Open</span></button></a>
+<a href="day19.html" style="text-decoration:none"><button class="day">19<span>🎁 Open</span></button></a>
+<a href="day20.html" style="text-decoration:none"><button class="day">20<span>🎁 Open</span></button></a>
+<a href="day21.html" style="text-decoration:none"><button class="day">21<span>🎁 Open</span></button></a>
+<a href="day22.html" style="text-decoration:none"><button class="day">22<span>🎁 Open</span></button></a>
+<a href="day23.html" style="text-decoration:none"><button class="day">23<span>🎁 Open</span></button></a>
+<a href="day24.html" style="text-decoration:none"><button class="day">24<span>🎁 Open</span></button></a>
+<a href="day25.html" style="text-decoration:none"><button class="day">25<span>🎁 Open</span></button></a>
+<a href="day26.html" style="text-decoration:none"><button class="day">26<span>🎁 Open</span></button></a>
+<a href="day27.html" style="text-decoration:none"><button class="day">27<span>🎁 Open</span></button></a>
+<a href="day28.html" style="text-decoration:none"><button class="day">28<span>🎁 Open</span></button></a>
+<a href="day29.html" style="text-decoration:none"><button class="day">29<span>🎁 Open</span></button></a>
+<a href="day30.html" style="text-decoration:none"><button class="day">30<span>🎁 Open</span></button></a>
+<a href="day31.html" style="text-decoration:none"><button class="day">31<span>🎁 Open</span></button></a>
+</div>
+<script>
+for(let i=0;i<35;i++){
+ const s=document.createElement("div");s.className="star";s.textContent=["✦","✧","✨","★"][i%4];
+ s.style.left=Math.random()*100+"vw";s.style.animationDuration=(4+Math.random()*7)+"s";
+ s.style.animationDelay=Math.random()*7+"s";s.style.fontSize=(12+Math.random()*20)+"px";
+ document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
