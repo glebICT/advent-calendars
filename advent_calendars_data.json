@@ -221,7 +221,7 @@
           "path": "./2025/andreanna/",
           "description": "Advent calendar"
         },
-         {
+        {
           "name": "Barva",
           "path": "./2025/barva/",
           "description": "Advent calendar"
@@ -241,10 +241,81 @@
           "path": "./2025/rostik/",
           "description": "Advent calendar"
         },
-         {
+        {
           "name": "Ivan",
           "path": "./2025/ivan/",
           "description": "Advent calendar"
+        }
+      ]
+    },
+    "year_2026": {
+      "description": "by GAHS students, year 2026",
+      "assignment": "Project assignment was to create an web based advent calendar using HTML table.",
+      "projects": [
+        {
+          "name": "Sandro",
+          "path": "./2026/sandro/",
+          "description": "Interactive advent calendar with 24 unique days: games, jokes, a quiz, music and more"
+        },
+        {
+          "name": "Maxim I.",
+          "path": "./2026/maxim_i/",
+          "description": "Photo advent calendar with a winter picture for each of 31 days"
+        },
+        {
+          "name": "Brennan",
+          "path": "./2026/brennan/",
+          "description": "Advent calendar(unfinished, only day 1 opens)"
+        },
+        {
+          "name": "Arian",
+          "path": "./2026/arian/",
+          "description": "Advent calendar with a short, humorous message for each of 24 days"
+        },
+        {
+          "name": "Emilia",
+          "path": "./2026/emilia/",
+          "description": "Advent calendar(unfinished, only day 1 opens)"
+        },
+        {
+          "name": "Liza L.",
+          "path": "./2026/liza_l/",
+          "description": "Picture advent calendar with 12 days"
+        },
+        {
+          "name": "Liza Pan",
+          "path": "./2026/liza_pan/",
+          "description": "Illustrated advent calendar with Christmas facts and traditions from around the world"
+        },
+        {
+          "name": "Liza Z.",
+          "path": "./2026/liza_z/",
+          "description": "Advent calendar with pictures and festive activity ideas, 20 days"
+        },
+        {
+          "name": "Michael S.",
+          "path": "./2026/michael_s/",
+          "description": "Advent calendar with New Year facts from around the world(some pictures are missing)"
+        },
+        {
+          "name": "Misha",
+          "path": "./2026/misha/",
+          "description": "Interactive advent calendar with presents to open, greetings and pictures"
+        },
+        {
+          "name": "Nika B.",
+          "path": "./2026/NIKA_B/",
+          "description": "Picture advent calendar with 24 days"
+        },
+        {
+          "name": "Vera M.",
+          "path": "./2026/vera_m/",
+          "description": "Advent calendar with a festive activity idea for almost every day"
+        },
+        {
+          "name": "Veronika B.",
+          "path": "./2026/veronika_b/",
+          "description": "Advent calendar with playful messages and internet humor"
         }
       ]
     }

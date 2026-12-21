@@ -9,7 +9,7 @@ fetch('./advent_calendars_data.json')
         const container = document.getElementById('calendar-container');
         container.innerHTML = '';
         
-        const openYear = getUrlParameter('year') || '2025'; 
+        const openYear = getUrlParameter('year') || '2026'; 
         
         Object.keys(data.advent_calendars).forEach(yearKey => {
             const yearData = data.advent_calendars[yearKey];
