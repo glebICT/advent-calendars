@@ -1,0 +1,114 @@
+html{
+    min-height: 100%;
+    background-color: #0b1a3a;
+    background-image: linear-gradient(#0b1a3a, #3a1f6b);
+}
+
+body{
+    margin: 0;
+    padding: 8px 16px 32px;
+    min-height: 100vh;
+    color: #f2f2f2;
+    font-family: "Trebuchet MS", Verdana, Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2{
+    color: white;
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+h1{
+    font-size: 2.5em;
+}
+
+img{
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    border: 4px solid white;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+p{
+    max-width: 600px;
+    margin: 16px auto;
+}
+
+p a{
+    color: #ffd700;
+}
+
+.credit{
+    margin-top: 8px;
+    color: #a9b4cc;
+    font-size: 14px;
+    text-align: center;
+}
+
+table{
+    margin: 0 auto;
+    border-spacing: 8px;
+    text-align: center;
+}
+
+table td{
+    padding: 0;
+    background-color: #b3122b;
+    border-radius: 10px;
+}
+
+table td a{
+    display: block;
+    padding: 20px;
+    color: #ffd700;
+    font-size: 30px;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+
+table td a:hover,
+table td a:focus{
+    transform: translateY(-4px) scale(1.1);
+}
+
+body::before{
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(circle at 30px 40px, #fff 0, #fff 2px, transparent 3px),
+        radial-gradient(circle at 120px 90px, #fff 0, #fff 3px, transparent 4px),
+        radial-gradient(circle at 200px 30px, #fff 0, #fff 2px, transparent 3px),
+        radial-gradient(circle at 70px 200px, #fff 0, #fff 3px, transparent 4px),
+        radial-gradient(circle at 250px 150px, #fff 0, #fff 2px, transparent 3px),
+        radial-gradient(circle at 160px 260px, #fff 0, #fff 4px, transparent 5px);
+    background-size: 200px 200px, 250px 250px, 300px 300px, 350px 350px, 400px 400px, 450px 450px;
+    animation: snow 12s linear infinite;
+}
+
+@keyframes snow{
+    to{
+        background-position: 0 200px, 0 250px, 0 300px, 0 350px, 0 400px, 0 450px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    body::before{
+        animation: none;
+    }
+    table td a{
+        transition: none;
+    }
+}
