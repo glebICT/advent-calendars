@@ -165,3 +165,16 @@ ul li p {
     color: #7f8c8d;
     padding: 2rem;
 }
+ul li {
+    scroll-margin-top: 20px;
+}
+
+ul li.anchor-target {
+    animation: anchor-flash 2s ease-out;
+}
+
+@keyframes anchor-flash {
+    from {
+        box-shadow: 0 0 0 4px #3498db;
+    }
+}
