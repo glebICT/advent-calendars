@@ -1,0 +1,26 @@
+body {
+ font-family: Arial, sans-serif;
+ background-color: #0b3d2e;
+ color: white;
+ text-align: center;
+}
+table {
+ margin: 0 auto;
+ border-spacing: 10px;
+}
+td {
+ width: 100px;
+ height: 100px;
+ background-color: #b3001b;
+ border-radius: 12px;
+ font-size: 32px;
+}
+td a {
+ display: block;
+ line-height: 100px;
+ color: white;
+ text-decoration: none;
+}
+td:hover {
+ background-color: #e0a800;
+}
