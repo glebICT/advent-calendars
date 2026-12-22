@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Advent Calendar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Advent Calendar</h1>
+  <p>Click a number!</p>
+
+  <table>
+    <tr>
+      <td ><a href="days/day07.html">7</a></td>
+      <td ><a href="days/day01.html">7</a></td>
+      <td ><a href="days/day02.html">7</a></td>
+      <td ><a href="days/day03.html">7</a></td>
+      <td ><a href="days/day04.html">7</a></td>
+      <td ><a href="days/day05.html">7</a></td>
+      <td ><a href="days/day06.html">7</a></td>
+      <td ><a href="days/day08.html">7</a></td>
+      <td ><a href="days/day09.html">7</a></td>
+      <td ><a href="days/day10.html">7</a></td>
+      <td ><a href="days/day11.html">7</a></td>
+      <td ><a href="days/day12.html">7</a></td>
+      <td ><a href="days/day13.html">7</a></td>
+      <td ><a href="days/day14.html">7</a></td>
+      <td ><a href="days/day15.html">7</a></td>
+      <td ><a href="days/day16.html">7</a></td>
+      <td ><a href="days/day17.html">7</a></td>
+      <td ><a href="days/day18.html">7</a></td>
+      <td ><a href="days/day19.html">7</a></td>
+      <td ><a href="days/day20.html">7</a></td>
+      <td ><a href="days/day21.html">7</a></td>
+      <td ><a href="days/day22.html">7</a></td>
+      <td ><a href="days/day23.html">7</a></td>
+      <td ><a href="days/day24.html">7</a></td>
+      <td onclick="openDoor(3)">3</td>
+      <td onclick="openDoor(14)">14</td>
+      <td onclick="openDoor(22)">22</td>
+      <td onclick="openDoor(1)">1</td>
+    </tr>
+    <tr>
+      <td onclick="openDoor(11)">11</td><td onclick="openDoor(5)">5</td><td onclick="openDoor(24)">24</td>
+      <td onclick="openDoor(9)">9</td><td onclick="openDoor(16)">16</td><td onclick="openDoor(2)">2</td>
+    </tr>
+    <tr>
+      <td onclick="openDoor(20)">20</td><td onclick="openDoor(13)">13</td><td onclick="openDoor(6)">6</td>
+      <td onclick="openDoor(18)">18</td><td onclick="openDoor(4)">4</td><td onclick="openDoor(23)">23</td>
+    </tr>
+    <tr>
+      <td onclick="openDoor(8)">8</td><td onclick="openDoor(15)">15</td><td onclick="openDoor(21)">21</td>
+      <td onclick="openDoor(10)">10</td><td onclick="openDoor(17)">17</td><td onclick="openDoor(12)">12</td>
+    </tr>
+  </table>
+
+  <div id="surprise">
+    <div id="picture"></div>
+    <p id="text"></p>
+  </div>
+
+  <p style="margin-top: 40px; color: gray;">by Artem Kotenko</p>
+
+  <script>
+    // One surprise for each day: [picture, text]
+    var surprises = {
+      1:  ["🍬", "A candy cane!"],
+      2:  ["🍫", "A piece of chocolate"],
+      3:  ["🎁", "A present for you"],
+      4:  ["🍪", "A gingerbread cookie"],
+      5:  ["🍭", "A big lollipop"],
+      6:  ["🎅", "Santa says hello!"],
+      7:  ["🧦", "A pair of warm socks"],
+      8:  ["🍩", "A sweet donut"],
+      9:  ["🎄", "A Christmas tree"],
+      10: ["🍬", "Some sweets"],
+      11: ["⛄", "A snowman"],
+      12: ["🎁", "Another present"],
+      13: ["🍫", "A chocolate bar"],
+      14: ["🔔", "Jingle bells!"],
+      15: ["🍪", "Chocolate chip cookies"],
+      16: ["🦌", "A reindeer"],
+      17: ["🧁", "A cupcake"],
+      18: ["⭐", "A shiny star"],
+      19: ["🍭", "A rainbow lollipop"],
+      20: ["🎁", "A surprise box"],
+      21: ["❄️", "The shortest day: a snowflake"],
+      22: ["🍰", "A piece of cake"],
+      23: ["🕯️", "A candle for the evening"],
+      24: ["🎅", "Merry Christmas!"]
+    };
+
+    function openDoor(day) {
+      document.getElementById("picture").textContent = surprises[day][0];
+      document.getElementById("text").textContent = "Day " + day + ": " + surprises[day][1];
+    }
+  </script>
+</body>
+</html>

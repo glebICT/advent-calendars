@@ -1,0 +1,27 @@
+body {
+    background-color: blueviolet;
+h1{text-align: center}
+p{
+    text-align: center;
+}
+    table {
+        width: 300px;
+        margin: auto;
+
+        tr {
+            td {
+                padding: 10px;
+                a {
+                    font-size: 30px;
+                    background-color: black;
+                    border: 1px solid black;
+                    padding: 10px;
+                    width: 64px;
+                    height: 64px;
+                    display: block;
+                    text-align: center;
+                }
+            }
+        }
+    }
+}
