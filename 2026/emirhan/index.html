@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advent Calendar</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 30px 15px;
+            background: #1e293b;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        h1 {
+            color: #ffd700;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #cbd5e1;
+            margin-bottom: 30px;
+        }
+        /* Таблица-сетка для подарков */
+        .calendar-table {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+            gap: 15px;
+            max-width: 750px;
+            margin: 0 auto;
+        }
+        /* Кнопка-подарок */
+        .gift-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: #0f172a;
+            border: 2px solid #ffd700;
+            border-radius: 12px;
+            padding: 20px 10px;
+            text-decoration: none;
+            color: #fff;
+            transition: transform 0.2s, background 0.2s;
+        }
+        .gift-box:hover {
+            transform: scale(1.06);
+            background: #e63946;
+            border-color: #fff;
+        }
+        .gift-icon {
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+        }
+        .day-num {
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎄 Advent Calendar 🎄</h1>
+    <p>Click on a gift to open it!</p>
+
+    <div class="calendar-table" id="calendar"></div>
+    <table>
+        <tr>
+            <td>
+                <a href="Day1.html">1</a>
+               
+
+                </a>
+            </td>
+            <td>
+                 <a href="Day2.html">2</a>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <a href="Day3.html">3</a>
+            </td>
+        </tr>
+            <
+    </table>
+
+    <!-- <script>
+        const calendar = document.getElementById('calendar');
+
+        // Автоматически создаем 24 подарка
+        for (let day = 1; day <= 24; day++) {
+            const gift = document.createElement('a');
+            gift.href = `day${day}/index.html`; // Ссылка на папку дня
+            gift.className = 'gift-box';
+            gift.innerHTML = `
+                <span class="gift-icon">🎁</span>
+                <span class="day-num">Day ${day}</span>
+            `;
+            calendar.appendChild(gift);
+        }
+    </script> -->
+
+</body>
+</html>
