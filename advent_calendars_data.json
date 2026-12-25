@@ -316,6 +316,36 @@
           "name": "Veronika B.",
           "path": "./2026/veronika_b/",
           "description": "Advent calendar with playful messages and internet humor"
+        },
+        {
+          "name": "Artyom K.",
+          "path": "./2026/artyom_k/",
+          "description": "Cat advent calendar with a different cat photo for each of 24 days"
+        },
+        {
+          "name": "Daniel S.",
+          "path": "./2026/daniel_s/",
+          "description": "Winter market advent calendar with a question to guess and a winter fact for each of 24 days"
+        },
+        {
+          "name": "Daniil B.",
+          "path": "./2026/daniil_b/",
+          "description": "Illustrated advent calendar with a festive message or activity idea for each of 24 days"
+        },
+        {
+          "name": "Egor B.",
+          "path": "./2026/egor_b/",
+          "description": "Text advent calendar with days named after Advent of Code puzzles"
+        },
+        {
+          "name": "German B.",
+          "path": "./2026/german_b/",
+          "description": "Illustrated advent calendar with a festive message or activity idea for each of 24 days"
+        },
+        {
+          "name": "Vasilisa Bi.",
+          "path": "./2026/vasilisa_bi/",
+          "description": "HLUPIK advent calendar(unfinished, some days are empty or missing)"
         }
       ]
     }
