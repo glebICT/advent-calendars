@@ -1,0 +1,40 @@
+body {
+    background-color: blueviolet;
+    &.day{
+        background: pink;
+        img{
+            display:flex;
+
+            flex-direction: column;
+            margin:auto;
+        }
+    }
+h1{text-align: center}
+p{
+    text-align: center;
+}
+    table {
+        width: 300px;
+        margin: auto;
+
+        tr {
+            td {
+                padding: 10px;
+                a {
+                    font-size: 30px;
+                    background-color: black;
+                    border: 1px solid black;
+                    padding: 10px;
+                    width: 64px;
+                    height: 64px;
+                    display: flex;
+                    text-align: center;
+                    text-decoration: none;
+                    color: rgb(255,255,255);
+                    align-items: center;
+                    justify-content: center;
+                }
+            }
+        }
+    }
+}
