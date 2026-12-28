@@ -346,6 +346,41 @@
           "name": "Vasilisa Bi.",
           "path": "./2026/vasilisa_bi/",
           "description": "HLUPIK advent calendar(unfinished, some days are empty or missing)"
+        },
+        {
+          "name": "Alice K.",
+          "path": "./2026/alice_k/",
+          "description": "Advent calendar(unfinished, only days 1-5 open)"
+        },
+        {
+          "name": "Angelina A.",
+          "path": "./2026/angelina_a/",
+          "description": "Funny picture advent calendar with 24 days"
+        },
+        {
+          "name": "Anton",
+          "path": "./2026/anton/",
+          "description": "Advent calendar with Christmas facts for 24 days and short holiday stories for December 25-31"
+        },
+        {
+          "name": "Emirhan",
+          "path": "./2026/emirhan/",
+          "description": "Advent calendar with festive activity ideas(unfinished, only days 1 and 3 open)"
+        },
+        {
+          "name": "Nikita",
+          "path": "./2026/nikita/",
+          "description": "Illustrated advent calendar with New Year facts from around the world(day 17 is empty)"
+        },
+        {
+          "name": "Olga S.",
+          "path": "./2026/olga_s/",
+          "description": "Picture advent calendar with 24 days(some pictures are missing)"
+        },
+        {
+          "name": "Vasilisa P.",
+          "path": "./2026/vasilisa_p/",
+          "description": "HLUPIK advent calendar with a playful task and a picture for each of 24 days(some pictures are missing)"
         }
       ]
     }
